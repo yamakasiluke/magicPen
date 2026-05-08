@@ -1,0 +1,12 @@
+.DS_Store
+.env
+.magicpen/
+.pytest_cache/
+.ruff_cache/
+.venv/
+plan/
+__pycache__/
+*.egg-info/
+*.pyc
+dist/
+
